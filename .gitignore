@@ -1,0 +1,27 @@
+# Streamlit
+.streamlit/
+static/
+google_credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+.venv/
+
+# Secrets
+*.secret
+*.key
+
+.vercel
+
+# Binary RARs
+*.rar
+
+# Local Data Reports
+data/farm_report_*.pdf
+data/farm_report_*.txt
+data/user_analytics.csv

@@ -1,0 +1,58 @@
+{
+  "u1": [
+    {
+      "role": "user",
+      "content": "my goats are eating less, what should I do"
+    },
+    {
+      "role": "assistant",
+      "content": "I can still help with a conservative livestock health checklist while AI generation is temporarily unavailable.\n\nYour request: my goats are eating less, what should I do\n\nImmediate actions:\n- Isolate any visibly sick animal.\n- Record symptoms, temperature, appetite, and stool changes.\n- Ensure clean water and dry shelter.\n- Contact a certified veterinarian for diagnosis and treatment."
+    }
+  ],
+  "dev@agritech.local": [
+    {
+      "role": "user",
+      "content": "Hello, how is my crop?"
+    },
+    {
+      "role": "assistant",
+      "content": "I can still help with a practical agronomy checklist while AI generation is temporarily unavailable.\n\nYour request: Hello, how is my crop?\n\nImmediate actions:\n- Check soil moisture and visible plant stress by field zone.\n- Verify fertilizer timing and dosage records.\n- Inspect pest pressure and isolate hotspot rows.\n- Prioritize actions with the highest yield risk first."
+    },
+    {
+      "role": "user",
+      "content": "Hello, how is giffy?"
+    },
+    {
+      "role": "assistant",
+      "content": "I can still help with a practical agronomy checklist while AI generation is temporarily unavailable.\n\nYour request: Hello, how is giffy?\n\nRecent context:\nPast Q: Hello, how is my crop?\nPast A: I can still help with a practical agronomy checklist while AI generation is temporarily unavailable.\n\nYour request: Hello, how is my crop?\n\nImmediate actions:\n- Check soil moisture and visible plant stress by field zone.\n- Verify fertilizer timing and dosage records.\n- Inspect pest pressure and isolate hotspot rows.\n- Prioritize actions with the highest yield risk first.\n\nImmediate actions:\n- Check soil moisture and visible plant stress by field zone.\n- Verify fertilizer timing and dosage records.\n- Inspect pest pressure and isolate hotspot rows.\n- Prioritize actions with the highest yield risk first."
+    }
+  ],
+  "guest": [
+    {
+      "role": "user",
+      "content": "Hello, how is my crop?"
+    },
+    {
+      "role": "assistant",
+      "content": "I can still help with a practical agronomy checklist while AI generation is temporarily unavailable.\n\nYour request: Hello, how is my crop?\n\nImmediate actions:\n- Check soil moisture and visible plant stress by field zone.\n- Verify fertilizer timing and dosage records.\n- Inspect pest pressure and isolate hotspot rows.\n- Prioritize actions with the highest yield risk first."
+    },
+    {
+      "role": "user",
+      "content": "Hello, how is my crop?"
+    },
+    {
+      "role": "assistant",
+      "content": "I can still help with a practical agronomy checklist while AI generation is temporarily unavailable.\n\nYour request: Hello, how is my crop?\n\nRecent context:\nPast Q: Hello, how is my crop?\nPast A: I can still help with a practical agronomy checklist while AI generation is temporarily unavailable.\n\nYour request: Hello, how is my crop?\n\nImmediate actions:\n- Check soil moisture and visible plant stress by field zone.\n- Verify fertilizer timing and dosage records.\n- Inspect pest pressure and isolate hotspot rows.\n- Prioritize actions with the highest yield risk first.\n\nImmediate actions:\n- Check soil moisture and visible plant stress by field zone.\n- Verify fertilizer timing and dosage records.\n- Inspect pest pressure and isolate hotspot rows.\n- Prioritize actions with the highest yield risk first."
+    }
+  ],
+  "abdullah@gmail.com@agritech.farm": [
+    {
+      "role": "user",
+      "content": "Hello, how is my crop?"
+    },
+    {
+      "role": "assistant",
+      "content": "I can still help with a practical agronomy checklist while AI generation is temporarily unavailable.\n\nYour request: Hello, how is my crop?\n\nImmediate actions:\n- Check soil moisture and visible plant stress by field zone.\n- Verify fertilizer timing and dosage records.\n- Inspect pest pressure and isolate hotspot rows.\n- Prioritize actions with the highest yield risk first."
+    }
+  ]
+}

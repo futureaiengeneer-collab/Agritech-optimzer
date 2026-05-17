@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriTech Optimizer | Livestock AI</title>
+    <meta name="description" content="A professional, modern dashboard for AgriTech livestock management and AI health diagnostics.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+
+    <!-- ===== LANDING PAGE VIEW ===== -->
+    <div id="landing-view" class="view active">
+
+        <!-- Navbar -->
+        <nav class="lp-nav">
+            <div class="lp-brand">
+                <i class="ph-fill ph-tractor"></i>
+                <span>AgriTech <span class="accent">AI</span></span>
+            </div>
+            <div class="lp-nav-actions">
+                <a href="#auth-section" class="lp-nav-link">Features</a>
+                <a href="#how-it-works" class="lp-nav-link">How It Works</a>
+                <a href="#auth-section" class="btn btn-primary btn-sm" id="lp-login-btn">Sign In</a>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="lp-hero">
+            <div class="lp-hero-badge">🌱 Powered by AI — Built for African Farmers</div>
+            <h1 class="lp-hero-title">The Future of<br><span class="lp-gradient-text">Livestock Management</span></h1>
+            <p class="lp-hero-sub">From herd tracking to AI diagnostics, smart nutrition, production analytics, and full financial control — all in one intelligent platform.</p>
+            <div class="lp-hero-btns">
+                <a href="#auth-section" class="btn btn-primary lp-cta-btn">
+                    <i class="ph ph-rocket-launch"></i> Get Started Free
+                </a>
+                <a href="#features" class="btn btn-outline lp-cta-btn">
+                    <i class="ph ph-arrow-down"></i> See What's Inside
+                </a>
+            </div>
+
+            <!-- Floating stats -->
+            <div class="lp-stats-row">
+                <div class="lp-stat">
+                    <strong>10+</strong>
+                    <span>Species Supported</span>
+                </div>
+                <div class="lp-stat">
+                    <strong>AI</strong>
+                    <span>Symptom Diagnosis</span>
+                </div>
+                <div class="lp-stat">
+                    <strong>100%</strong>
+                    <span>Private Data</span>
+                </div>
+                <div class="lp-stat">
+                    <strong>Free</strong>
+                    <span>No Credit Card</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Grid -->
+        <section class="lp-features" id="features">
+            <div class="lp-section-label">Features</div>
+            <h2 class="lp-section-title">Everything your farm needs</h2>
+            <p class="lp-section-sub">Six powerful modules working together to help you raise healthier animals and run a more profitable operation.</p>
+
+            <div class="lp-features-grid">
+                <div class="lp-feature-card">
+                    <div class="lp-feature-icon" style="background: rgba(46,125,50,0.12); color:#2e7d32;">
+                        <i class="ph-fill ph-cow"></i>
+                    </div>
+                    <h3>Digital Herd Management</h3>
+                    <p>Add, track, and manage every animal on your farm. Record species, weight, health status, and see your entire herd at a glance.</p>
+                    <ul class="lp-feature-list">
+                        <li><i class="ph ph-check-circle"></i> Add & remove animals</li>
+                        <li><i class="ph ph-check-circle"></i> Track 10+ species</li>
+                        <li><i class="ph ph-check-circle"></i> Weight & status history</li>
+                    </ul>
+                </div>
+
+                <div class="lp-feature-card">
+                    <div class="lp-feature-icon" style="background: rgba(239,68,68,0.1); color:#dc2626;">
+                        <i class="ph-fill ph-stethoscope"></i>
+                    </div>
+                    <h3>AI Health Diagnostics</h3>
+                    <p>Select symptoms you observe and our AI instantly identifies potential diseases, severity levels, and recommended treatments.</p>
+                    <ul class="lp-feature-list">
+                        <li><i class="ph ph-check-circle"></i> 20+ disease database</li>
+                        <li><i class="ph ph-check-circle"></i> Symptom-based diagnosis</li>
+                        <li><i class="ph ph-check-circle"></i> Vet-quality AI analysis</li>
+                    </ul>
+                </div>
+
+                <div class="lp-feature-card">
+                    <div class="lp-feature-icon" style="background: rgba(234,179,8,0.1); color:#b45309;">
+                        <i class="ph-fill ph-plant"></i>
+                    </div>
+                    <h3>Smart Nutrition Calculator</h3>
+                    <p>Calculate exact daily feed requirements per animal species, weight, and life stage. Get roughage vs concentrate breakdowns instantly.</p>
+                    <ul class="lp-feature-list">
+                        <li><i class="ph ph-check-circle"></i> Dry matter intake (DMI)</li>
+                        <li><i class="ph ph-check-circle"></i> Stage-based feeding plans</li>
+                        <li><i class="ph ph-check-circle"></i> Per-animal calculations</li>
+                    </ul>
+                </div>
+
+                <div class="lp-feature-card">
+                    <div class="lp-feature-icon" style="background: rgba(59,130,246,0.1); color:#1d4ed8;">
+                        <i class="ph-fill ph-calendar-check"></i>
+                    </div>
+                    <h3>Health & Vaccine Schedule</h3>
+                    <p>Never miss a vaccination or deworming again. Get a complete species-specific health maintenance calendar with frequencies.</p>
+                    <ul class="lp-feature-list">
+                        <li><i class="ph ph-check-circle"></i> All species schedules</li>
+                        <li><i class="ph ph-check-circle"></i> Vaccine reminders</li>
+                        <li><i class="ph ph-check-circle"></i> Task-based calendar</li>
+                    </ul>
+                </div>
+
+                <div class="lp-feature-card">
+                    <div class="lp-feature-icon" style="background: rgba(16,185,129,0.1); color:#047857;">
+                        <i class="ph-fill ph-chart-line-up"></i>
+                    </div>
+                    <h3>Production Tracking</h3>
+                    <p>Log daily milk, egg, and weight gain records per animal. Get summary stats and trends to measure your farm's output over time.</p>
+                    <ul class="lp-feature-list">
+                        <li><i class="ph ph-check-circle"></i> Milk & egg logging</li>
+                        <li><i class="ph ph-check-circle"></i> Weight gain history</li>
+                        <li><i class="ph ph-check-circle"></i> Production summaries</li>
+                    </ul>
+                </div>
+
+                <div class="lp-feature-card">
+                    <div class="lp-feature-icon" style="background: rgba(168,85,247,0.1); color:#7c3aed;">
+                        <i class="ph-fill ph-money"></i>
+                    </div>
+                    <h3>Farm Finance Manager</h3>
+                    <p>Record income and expenses, categorize transactions, and see your net profit at a glance. Full financial clarity for your operation.</p>
+                    <ul class="lp-feature-list">
+                        <li><i class="ph ph-check-circle"></i> Income & expense log</li>
+                        <li><i class="ph ph-check-circle"></i> Category tracking</li>
+                        <li><i class="ph ph-check-circle"></i> Profit & loss summary</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Banner -->
+        <section class="lp-ai-banner">
+            <div class="lp-ai-banner-inner">
+                <div class="lp-ai-banner-icon"><i class="ph-fill ph-sparkle"></i></div>
+                <div>
+                    <h3>Built-in AI Farm Expert</h3>
+                    <p>Chat with an AI trained as an Agronomist, Veterinarian, Market Analyst, or Task Assistant — right inside the app. No extra tools needed.</p>
+                </div>
+                <a href="#auth-section" class="btn btn-primary">Try the AI →</a>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="lp-how" id="how-it-works">
+            <div class="lp-section-label">Simple Setup</div>
+            <h2 class="lp-section-title">Up and running in 3 steps</h2>
+            <div class="lp-steps">
+                <div class="lp-step">
+                    <div class="lp-step-num">1</div>
+                    <h4>Create Your Account</h4>
+                    <p>Sign up for free using Google or email. Your data stays private and synced to your account only.</p>
+                </div>
+                <div class="lp-step-arrow"><i class="ph ph-arrow-right"></i></div>
+                <div class="lp-step">
+                    <div class="lp-step-num">2</div>
+                    <h4>Add Your Animals</h4>
+                    <p>Register your herd — cattle, sheep, goats, poultry, and more. Each animal gets its own profile.</p>
+                </div>
+                <div class="lp-step-arrow"><i class="ph ph-arrow-right"></i></div>
+                <div class="lp-step">
+                    <div class="lp-step-num">3</div>
+                    <h4>Optimize Everything</h4>
+                    <p>Run diagnostics, calculate feed, track production, log finances, and let AI guide your decisions daily.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Auth Section -->
+        <section class="lp-auth-section" id="auth-section">
+            <h2 class="lp-section-title" style="color:#fff;">Start managing your farm today</h2>
+            <p style="color:rgba(255,255,255,0.7); text-align:center; margin-bottom:2rem;">Free forever. No credit card required.</p>
+
+            <div class="lp-auth-card glass-panel">
+                <!-- Tabs -->
+                <div class="lp-auth-tabs">
+                    <button class="lp-auth-tab active" id="tab-signin-btn" onclick="switchAuthTab('signin')">Sign In</button>
+                    <button class="lp-auth-tab" id="tab-signup-btn" onclick="switchAuthTab('signup')">Sign Up</button>
+                </div>
+
+                <!-- Sign In Form -->
+                <div id="lp-signin-form" class="lp-auth-form">
+                    <form id="native-login-form">
+                        <div class="input-group">
+                            <label for="username">Email Address</label>
+                            <input type="text" id="username" placeholder="farmer@agri.com" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" placeholder="••••••••" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="ph ph-sign-in"></i> Sign In
+                        </button>
+                    </form>
+
+                    <div class="divider"><span>or</span></div>
+
+                    <button id="google-login-btn" class="btn btn-google btn-block">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="Google" style="width:18px; margin-right:8px;">
+                        Continue with Google
+                    </button>
+
+                    <div class="divider"><span>Developer Access</span></div>
+                    <button id="bypass-login-btn" class="btn btn-secondary btn-block">
+                        <i class="ph ph-rocket-launch"></i> Bypass Login (Fast Track)
+                    </button>
+                </div>
+
+                <!-- Sign Up Form -->
+                <div id="lp-signup-form" class="lp-auth-form hidden">
+                    <form id="signup-form" onsubmit="handleSignUp(event)">
+                        <div class="input-group">
+                            <label>Full Name</label>
+                            <input type="text" id="signup-name" placeholder="e.g. Mujahid Abdullah" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Email Address</label>
+                            <input type="email" id="signup-email" placeholder="farmer@agri.com" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Password</label>
+                            <input type="password" id="signup-password" placeholder="Create a password (min 6 chars)" required minlength="6">
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="ph ph-user-plus"></i> Create My Account
+                        </button>
+                    </form>
+
+                    <div class="divider"><span>or</span></div>
+
+                    <button class="btn btn-google btn-block" onclick="document.getElementById('google-login-btn').click()">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="Google" style="width:18px; margin-right:8px;">
+                        Sign Up with Google
+                    </button>
+                </div>
+
+                <p class="foot-note" style="margin-top:1rem;">By signing in you agree to our Terms of Service. Your farm data is private and encrypted.</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="lp-footer">
+            <div class="lp-brand" style="font-size:1.1rem;">
+                <i class="ph-fill ph-tractor"></i>
+                <span>AgriTech <span class="accent">AI</span></span>
+            </div>
+            <p style="color:rgba(255,255,255,0.4); font-size:0.83rem; margin-top:8px;">© 2025 AgriTech Optimizer. Built to empower every farmer.</p>
+        </footer>
+
+    </div>
+    <!-- ===== END LANDING PAGE ===== -->
+
+
+    <!-- Main App View -->
+    <div id="app-view" class="view">
+        <nav class="sidebar glass-panel">
+            <div class="brand">
+                <i class="ph-fill ph-tractor"></i>
+                <span>AgriTech AI</span>
+            </div>
+            <ul class="nav-links">
+                <li data-target="home" class="active"><i class="ph ph-house"></i> Home</li>
+                <li data-target="herd"><i class="ph ph-cow"></i> My Herd</li>
+                <li data-target="health"><i class="ph ph-stethoscope"></i> Health</li>
+                <li data-target="nutrition"><i class="ph ph-plant"></i> Nutrition</li>
+                <li data-target="schedule"><i class="ph ph-calendar"></i> Schedule</li>
+                <li data-target="production"><i class="ph ph-trending-up"></i> Production</li>
+                <li data-target="finance"><i class="ph ph-money"></i> Finance</li>
+                <li data-target="research"><i class="ph ph-magnifying-glass"></i> Deep Research</li>
+            </ul>
+            <div class="user-profile">
+                <div class="avatar"><i class="ph ph-user"></i></div>
+                <div class="user-info">
+                    <span id="display-name">Farmer</span>
+                    <small>Pro Member</small>
+                </div>
+                <button id="logout-btn" class="btn-icon"><i class="ph ph-sign-out"></i></button>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <!-- Home Tab -->
+            <section id="tab-home" class="tab-content active fade-in">
+                <div class="banner">
+                    <img id="banner-img" src="" alt="Farm Dashboard Banner">
+                    <div class="banner-overlay">
+                        <h2 id="greeting">Good Morning, Farmer!</h2>
+                        <p>Here is the live status of your virtual farm.</p>
+                    </div>
+                    <div class="banner-controls">
+                        <p id="banner-caption">Your Farm</p>
+                        <button id="upload-farm-photo-btn" class="btn btn-small"><i class="ph ph-camera"></i> Snap / Upload Photo</button>
+                    </div>
+                </div>
+
+                <input type="file" id="farm-photo-input" accept="image/*" capture="environment" style="display: none;">
+
+                <div class="metrics-grid">
+                    <div class="metric-card gradient-green">
+                        <h2 id="metric-animals">0</h2>
+                        <p>Total Animals</p>
+                    </div>
+                    <div class="metric-card gradient-orange">
+                        <h2 id="metric-supplies">0</h2>
+                        <p>Supplies (kg)</p>
+                    </div>
+                    <div class="metric-card gradient-blue">
+                        <h2>5</h2>
+                        <p>Next Vaccinations</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="card glass-panel">
+                        <h3>📋 Today's Checklist</h3>
+                        <div class="checklist">
+                            <label class="checkbox-container">
+                                <input type="checkbox" checked> Check water levels in the north pasture
+                                <span class="checkmark"></span>
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox"> Administer FMD vaccine to new calves
+                                <span class="checkmark"></span>
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox"> Review monthly fodder inventory
+                                <span class="checkmark"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="card glass-panel tip-card">
+                        <div class="tip-icon"><i class="ph-fill ph-lightbulb"></i></div>
+                        <div>
+                            <h4>Farming Tip</h4>
+                            <p>Rotating your grazing pastures every 3 days can improve soil health and reduce parasite loads in your livestock.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Herd Tab -->
+            <section id="tab-herd" class="tab-content fade-in">
+                <header class="section-header">
+                    <h2>🐄 My Digital Herd</h2>
+                    <button id="add-animal-toggle" class="btn btn-primary"><i class="ph ph-plus"></i> Add Animal</button>
+                </header>
+
+                <div id="add-animal-form-container" class="card glass-panel hidden">
+                    <h3>Add New Animal</h3>
+                    <form id="add-animal-form">
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>Animal Name/ID</label>
+                                <input type="text" id="animal-name" required placeholder="e.g. Bessie">
+                            </div>
+                            <div class="input-group">
+                                <label>Species</label>
+                                <select id="animal-type">
+                                    <option>Cattle</option>
+                                    <option>Sheep</option>
+                                    <option>Goat</option>
+                                    <option>Pig</option>
+                                    <option>Rabbit</option>
+                                    <option>Horse</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label>Weight (kg)</label>
+                                <input type="number" id="animal-weight" value="50" min="1" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-success">Save to Herd</button>
+                    </form>
+                </div>
+
+                <div id="herd-list" class="herd-grid">
+                    <!-- Herd cards generated via JS -->
+                </div>
+            </section>
+
+            <!-- Health Tab -->
+            <section id="tab-health" class="tab-content fade-in">
+                <h2>🩺 Interactive Health Diagnostic Wizard</h2>
+                <p class="subtitle">Select observed symptoms below to get an AI-driven health assessment.</p>
+
+                <div class="health-layout">
+                    <div class="card glass-panel symptoms-card">
+                        <h3>What symptoms are you observing?</h3>
+                        <div class="symptoms-grid" id="symptoms-container">
+                            <!-- Checkboxes generated by JS -->
+                        </div>
+                        <button id="run-diagnostic" class="btn btn-primary mt-4">Run Diagnostic Analysis</button>
+                    </div>
+
+                    <div class="card glass-panel results-card">
+                        <h3>Diagnostic Result</h3>
+                        <div id="diagnostic-results">
+                            <p class="placeholder-text">Results will appear here after analysis...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Nutrition Tab -->
+            <section id="tab-nutrition" class="tab-content fade-in">
+                <h2>🌾 Smart Nutrition & Fodder Calculator</h2>
+                
+                <div class="nutrition-layout">
+                    <div class="card glass-panel form-card">
+                        <div class="input-group">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="use-herd-toggle"> Select Animal from My Herd
+                                <span class="checkmark"></span>
+                            </label>
+                        </div>
+                        
+                        <div id="herd-select-container" class="input-group hidden">
+                            <label>Choose Animal:</label>
+                            <select id="nutrition-herd-select"></select>
+                            <p id="nutrition-herd-info" class="helper-text"></p>
+                        </div>
+
+                        <div id="manual-select-container">
+                            <div class="input-group">
+                                <label>Select Animal Type:</label>
+                                <select id="nutrition-type-select">
+                                    <option>Cattle</option><option>Sheep</option><option>Goat</option>
+                                    <option>Rabbit</option><option>Horse</option><option>Pigs</option>
+                                    <option>Poultry (Broilers/Layers)</option><option>Donkey</option>
+                                    <option>Camel</option><option>Turkey</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label>Animal Weight (kg):</label>
+                                <input type="number" id="nutrition-weight" value="450" min="0.1" step="0.1">
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Select Life Stage:</label>
+                            <select id="nutrition-stage">
+                                <option>Maintenance</option>
+                                <option>Growth</option>
+                                <option>Lactation (High Yield)</option>
+                                <option>Lactation (Low Yield)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="card glass-panel results-card">
+                        <h3>Recommended Feed Breakdown</h3>
+                        <div class="big-metric">
+                            <span id="dmi-result">0.00</span> <small>kg / day Total DMI</small>
+                        </div>
+
+                        <div class="feed-bars">
+                            <div class="feed-item">
+                                <div class="feed-label">
+                                    <span>Roughage (<span id="roughage-pct">0</span>%)</span>
+                                    <strong id="roughage-kg">0.00 kg</strong>
+                                </div>
+                                <div class="progress-bar"><div id="roughage-bar" class="fill green"></div></div>
+                                <small>Hay, Grass, Pellets, Silage, Crop residues</small>
+                            </div>
+                            
+                            <div class="feed-item mt-4">
+                                <div class="feed-label">
+                                    <span>Concentrate (<span id="concentrate-pct">0</span>%)</span>
+                                    <strong id="concentrate-kg">0.00 kg</strong>
+                                </div>
+                                <div class="progress-bar"><div id="concentrate-bar" class="fill orange"></div></div>
+                                <small>Grains, Dairy Meal, Protein Cakes, Minerals</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Schedule Tab -->
+            <section id="tab-schedule" class="tab-content fade-in">
+                <h2>📅 Essential Health & Maintenance Schedule</h2>
+                <p class="subtitle">Follow this general guide to keep your diverse livestock healthy.</p>
+
+                <div class="card glass-panel">
+                    <div class="animal-tabs" id="schedule-tabs">
+                        <!-- Generated by JS -->
+                    </div>
+                    <div class="table-responsive">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Task</th>
+                                    <th>Frequency</th>
+                                    <th>Importance</th>
+                                </tr>
+                            </thead>
+                            <tbody id="schedule-tbody">
+                                <!-- Generated by JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <p class="disclaimer">⚠️ Disclaimer: This AI tool is for informational purposes only. Always consult a certified veterinarian for definitive medical advice.</p>
+            </section>
+
+            <!-- Production Tab -->
+            <section id="tab-production" class="tab-content fade-in">
+                <h2>📊 Production & Productivity Tracking</h2>
+                <p class="subtitle">Monitor milk, egg, meat, and weight gain production metrics.</p>
+
+                <div class="production-grid">
+                    <div class="card glass-panel production-card">
+                        <h3>🥛 Milk Production</h3>
+                        <div class="input-group">
+                            <label>Liters per day</label>
+                            <input type="number" id="milk-input" placeholder="0" min="0" step="0.1">
+                        </div>
+                        <div class="input-group">
+                            <label>Animal</label>
+                            <select id="milk-animal-select"></select>
+                        </div>
+                        <button class="btn btn-success" onclick="recordMilkProduction()">Record Milk</button>
+                        <p id="milk-stats" class="stat-text">Total: 0 L/day</p>
+                    </div>
+
+                    <div class="card glass-panel production-card">
+                        <h3>🥚 Egg Production</h3>
+                        <div class="input-group">
+                            <label>Eggs per day</label>
+                            <input type="number" id="egg-input" placeholder="0" min="0" step="1">
+                        </div>
+                        <div class="input-group">
+                            <label>Animal</label>
+                            <select id="egg-animal-select"></select>
+                        </div>
+                        <button class="btn btn-success" onclick="recordEggProduction()">Record Eggs</button>
+                        <p id="egg-stats" class="stat-text">Total: 0 eggs/day</p>
+                    </div>
+
+                    <div class="card glass-panel production-card">
+                        <h3>⚖️ Weight Tracking</h3>
+                        <div class="input-group">
+                            <label>Weight Gain (kg)</label>
+                            <input type="number" id="weight-input" placeholder="0" min="0" step="0.5">
+                        </div>
+                        <div class="input-group">
+                            <label>Animal</label>
+                            <select id="weight-animal-select"></select>
+                        </div>
+                        <button class="btn btn-success" onclick="recordWeightGain()">Record Weight</button>
+                        <p id="weight-stats" class="stat-text">Average: 0 kg/week</p>
+                    </div>
+                </div>
+
+                <div class="card glass-panel">
+                    <h3>📈 Production Summary</h3>
+                    <div class="production-summary" id="production-summary">
+                        <p class="placeholder-text">Add production records to see summary statistics.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Finance Tab -->
+            <section id="tab-finance" class="tab-content fade-in">
+                <h2>💰 Farm Finance Management</h2>
+                <p class="subtitle">Track expenses and income to monitor farm profitability.</p>
+
+                <div class="finance-layout">
+                    <div class="card glass-panel">
+                        <h3>💸 Record Transaction</h3>
+                        <div class="input-group">
+                            <label>Type</label>
+                            <select id="transaction-type">
+                                <option value="expense">Expense</option>
+                                <option value="income">Income</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Category</label>
+                            <select id="transaction-category">
+                                <option value="feed">Animal Feed</option>
+                                <option value="medicine">Medicine & Vaccines</option>
+                                <option value="equipment">Equipment</option>
+                                <option value="labor">Labor</option>
+                                <option value="milkDairy">Milk/Dairy</option>
+                                <option value="meatLivestock">Meat/Livestock</option>
+                                <option value="eggs">Eggs</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Amount</label>
+                            <input type="number" id="transaction-amount" placeholder="0" min="0" step="0.01">
+                        </div>
+                        <div class="input-group">
+                            <label>Description</label>
+                            <input type="text" id="transaction-description" placeholder="e.g. Bought 50kg hay">
+                        </div>
+                        <button class="btn btn-primary" onclick="recordTransaction()">Record</button>
+                    </div>
+
+                    <div class="card glass-panel">
+                        <h3>📊 Financial Summary</h3>
+                        <div class="finance-summary">
+                            <div class="summary-box income-box">
+                                <p>Total Income</p>
+                                <h3 id="total-income">$0.00</h3>
+                            </div>
+                            <div class="summary-box expense-box">
+                                <p>Total Expenses</p>
+                                <h3 id="total-expenses">$0.00</h3>
+                            </div>
+                            <div class="summary-box profit-box">
+                                <p>Net Profit</p>
+                                <h3 id="net-profit">$0.00</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card glass-panel">
+                    <h3>📋 Recent Transactions</h3>
+                    <div class="transaction-list" id="transaction-list">
+                        <p class="placeholder-text">No transactions recorded yet.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Deep Research Tab -->
+            <section id="tab-research" class="tab-content fade-in">
+                <div class="card glass-panel">
+                    <h3>🔍 AI Deep Research</h3>
+                    <p style="color:var(--text-muted); margin-bottom:1.5rem;">Perform real-time Chrome & web-crawled deep research on any agricultural topic. The AI searches high-trust academic, governmental, and farming sources, compiles a comprehensive report, and can optionally email it directly to you.</p>
+                    
+                    <form id="research-form" onsubmit="runDeepResearch(event)">
+                        <div class="input-group">
+                            <label for="research-query">Research Topic / Question</label>
+                            <input type="text" id="research-query" placeholder="e.g. Best organic pest control methods for tomato farms in high humidity" required>
+                        </div>
+                        <div class="input-group" style="margin-top:1rem;">
+                            <label for="research-email">Email Delivery (Optional)</label>
+                            <input type="email" id="research-email" placeholder="e.g. yourname@gmail.com">
+                        </div>
+                        <button type="submit" id="research-submit-btn" class="btn btn-primary" style="margin-top:1.5rem; width:100%; display:flex; align-items:center; justify-content:center; gap:0.5rem;">
+                            <i class="ph ph-sparkle"></i> Launch Deep Research Engine
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Research Loading State -->
+                <div id="research-loading" class="card glass-panel hidden" style="text-align:center; padding:3rem 1.5rem;">
+                    <div class="spinner animate-spin" style="font-size:2.5rem; color:var(--primary); margin-bottom:1rem; display:inline-block;">
+                        <i class="ph ph-spinner"></i>
+                    </div>
+                    <h4 style="margin-bottom:0.5rem;">Running Chrome Web Research...</h4>
+                    <p style="color:var(--text-muted);">Browsing reputable agriculture publications, academic papers, and market reports. This may take up to 20 seconds...</p>
+                </div>
+
+                <!-- Research Results Card -->
+                <div id="research-results" class="card glass-panel hidden" style="margin-top:1.5rem;">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.5rem; flex-wrap:wrap; gap:1rem;">
+                        <h3>📋 Research Findings</h3>
+                        <button class="btn btn-secondary btn-small" onclick="window.print()" style="display:flex; align-items:center; gap:0.25rem;">
+                            <i class="ph ph-printer"></i> Print / Save PDF
+                        </button>
+                    </div>
+
+                    <!-- Short Summary Box -->
+                    <div class="summary-box" style="background:rgba(46,125,50,0.08); border-left:4px solid var(--primary); padding:1rem; border-radius:8px; margin-bottom:1.5rem;">
+                        <h4 style="color:var(--primary); margin-bottom:0.5rem; display:flex; align-items:center; gap:0.25rem;">
+                            <i class="ph-fill ph-lightbulb"></i> Executive Summary
+                        </h4>
+                        <p id="research-short-summary" style="line-height:1.6; font-size:0.95rem; font-weight:500;"></p>
+                    </div>
+
+                    <!-- Main Report Body -->
+                    <div class="report-content-wrapper" style="border:1px solid var(--border); border-radius:8px; padding:1.5rem; background:rgba(255,255,255,0.3); line-height:1.7; font-size:1rem; max-height:500px; overflow-y:auto; margin-bottom:1.5rem;">
+                        <div id="research-report-body" class="markdown-body"></div>
+                    </div>
+
+                    <!-- Citations Panel -->
+                    <div id="research-citations-panel" style="margin-top:1.5rem; padding-top:1.5rem; border-top:1px solid var(--border);">
+                        <h4 style="margin-bottom:0.75rem; display:flex; align-items:center; gap:0.25rem;">
+                            <i class="ph ph-link"></i> Verified Web Sources & Citations
+                        </h4>
+                        <ul id="research-citations-list" class="citations-list" style="list-style-type:none; padding:0; display:flex; flex-direction:column; gap:0.75rem;"></ul>
+                    </div>
+
+                    <!-- Follow-up Prompt Badges -->
+                    <div id="research-followups-panel" style="margin-top:1.5rem; padding-top:1.5rem; border-top:1px solid var(--border);">
+                        <h4 style="margin-bottom:0.75rem;">💡 Recommended Follow-up Topics</h4>
+                        <div id="research-followups-list" style="display:flex; flex-wrap:wrap; gap:0.75rem;"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="ai-panel-toggle" class="ai-panel-toggle">
+        <i class="ph ph-chat-centered-dots"></i>
+    </div>
+
+    <div id="ai-panel" class="ai-panel glass-panel">
+        <div class="ai-header">
+            <h3><i class="ph-fill ph-sparkle"></i> AgriTech AI Assistant</h3>
+            <i id="ai-panel-close" class="ph ph-x ai-panel-close"></i>
+        </div>
+        <div class="ai-modes-bar">
+            <button class="ai-mode-btn active" data-mode="agronomist">Agronomist</button>
+            <button class="ai-mode-btn" data-mode="vet">Veterinarian</button>
+            <button class="ai-mode-btn" data-mode="analyst">Market Analyst</button>
+            <button class="ai-mode-btn" data-mode="assistant">Task Assistant</button>
+        </div>
+        <div id="ai-chat-area" class="ai-chat-area">
+            <div class="ai-message ai">
+                Hello! I'm your integrated Farm AI. How can I help you optimize your farm today?
+            </div>
+        </div>
+        <div class="ai-input-area">
+            <div id="ai-report-btn" class="ai-report-btn">
+                <i class="ph ph-presentation-chart"></i> Generate AI Farm Report (PPTX)
+            </div>
+            <form id="ai-chat-form" class="ai-input-row">
+                <input type="text" id="ai-chat-input" placeholder="Ask anything about your farm..." required>
+                <button type="submit" class="btn btn-primary"><i class="ph ph-paper-plane-right"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
